@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "vite build",
+  "framework": null,
+  "rewrites": [
+    {
+      "source": "/__l5e/:path*",
+      "destination": "https://project--30bbc56d-0e28-45fb-b990-725239639bef.lovable.app/__l5e/:path*"
+    }
+  ]
+}
